@@ -1,0 +1,757 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>E-Waste Management</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Verdana, sans-serif;
+  color: #333;
+  line-height: 1.7;
+  background-color: #e3f2fd;
+  background-image:
+    linear-gradient(#0d47a114 1px, transparent 1px),
+    linear-gradient(90deg, #0d47a114 1px, transparent 1px);
+  background-size: 32px 32px;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+header {
+  background: linear-gradient(135deg, #0d47a1, #0288d1);
+  color: white;
+  text-align: center;
+  padding: 36px 16px;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2.5rem;
+}
+
+nav {
+  position: sticky;
+  top: 0;
+  background: #bbdefb;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 24px;
+  padding: 14px;
+  z-index: 10;
+}
+
+nav a {
+  color: #0d47a1;
+  font-weight: bold;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+nav a:hover {
+  color: #0288d1;
+}
+
+nav a.active {
+  border-bottom: 3px solid #0d47a1;
+}
+
+section {
+  max-width: 900px;
+  width: 100%;
+  margin: auto;
+  padding: 24px;
+  flex: 1;
+}
+
+h2 {
+  color: #0d47a1;
+  border-bottom: 3px solid #00bcd4;
+  padding-bottom: 8px;
+}
+
+.photos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+}
+
+figure {
+  margin: 0;
+  background: white;
+  padding: 14px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+figure img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+}
+
+th, td {
+  border: 1px solid #bbb;
+  padding: 8px;
+  text-align: left;
+}
+
+th {
+  background: #0d47a1;
+  color: white;
+}
+
+td input {
+  width: 100%;
+  padding: 6px;
+}
+
+.btn {
+  display: inline-block;
+  background: #80deea;
+  color: #0d47a1;
+  border: 0;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-family: inherit;
+  font-weight: bold;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: #4dd0e1;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  border-top: 5px solid #0288d1;
+}
+
+.card span {
+  font-size: 2.8rem;
+}
+
+label {
+  display: block;
+  margin: 6px 0;
+}
+
+input[type=text],
+input[type=email],
+input[type=number],
+textarea {
+  display: block;
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #aaa;
+  border-radius: 5px;
+  font-family: inherit;
+}
+
+.scale {
+  height: 28px;
+  background: white;
+  border: 2px solid #0d47a1;
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+#bar {
+  height: 100%;
+  width: 0;
+  background: #00acc1;
+}
+
+.visual-box {
+  background: white;
+  padding: 22px;
+  margin-top: 25px;
+  border-radius: 12px;
+  border: 2px solid #0288d1;
+  text-align: center;
+  box-shadow: 0 3px 10px #00000012;
+}
+
+.visual-box h3 {
+  color: #0d47a1;
+  margin-top: 0;
+}
+
+.visual-box p {
+  margin-bottom: 16px;
+}
+
+footer {
+  background: #0d47a1;
+  color: white;
+  text-align: center;
+  padding: 14px;
+  margin-top: auto;
+}
+
+@media(max-width: 600px) {
+  header h1 {
+    font-size: 1.8rem;
+  }
+
+  nav {
+    gap: 14px;
+  }
+
+  section {
+    padding: 16px;
+  }
+
+  table {
+    font-size: 12px;
+  }
+
+  th, td {
+    padding: 5px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>♻️ E-Waste Management</h1>
+<p>Reduce, reuse and recycle for a cleaner planet</p>
+</header>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#types">Types</a>
+<a href="#how">How It Works</a>
+<a href="#effects">Effects</a>
+<a href="#examples">Real Examples</a>
+<a href="#comparison">Comparison</a>
+<a href="#benefits">Benefits</a>
+<a href="#calculator">Calculator</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<!-- HOME PAGE -->
+
+<section id="home">
+
+<h2>What is E-Waste?</h2>
+
+<p>E-waste means discarded electrical and electronic items such as mobiles, laptops, TVs and batteries.</p>
+
+<p><b>Why should we care?</b> The world generated 62 million tonnes in 2022, and only 22.3% was recorded as properly recycled (Global E-waste Monitor 2024).</p>
+
+<div class="photos">
+
+<figure>
+<img src="picture1.jfif" alt="E-waste collection bin">
+<figcaption>E-waste collection bin</figcaption>
+</figure>
+
+<figure>
+<img src="picture2.jfif" alt="Old electronics">
+<figcaption>Old electronics</figcaption>
+</figure>
+
+</div>
+
+</section>
+
+<!-- TYPES PAGE -->
+
+<section id="types">
+
+<h2>Types of E-Waste</h2>
+
+<div class="grid">
+
+<div class="card">
+<span>📱</span>
+<h3>IT and communication</h3>
+<p>Mobiles, laptops, printers, routers.</p>
+</div>
+
+<div class="card">
+<span>📺</span>
+<h3>Consumer electronics</h3>
+<p>TVs, speakers, cameras.</p>
+</div>
+
+<div class="card">
+<span>🧺</span>
+<h3>Home appliances</h3>
+<p>Fridges, washing machines, microwaves.</p>
+</div>
+
+<div class="card">
+<span>🔋</span>
+<h3>Parts</h3>
+<p>Batteries, chargers, circuit boards.</p>
+</div>
+
+</div>
+
+<div class="photos">
+
+<figure>
+<img src="types.jpg.jfif" alt="Types of e-waste">
+<figcaption>Types of E-Waste</figcaption>
+</figure>
+
+</div>
+
+<h2>Why is it increasing?</h2>
+
+<ul>
+<li>Frequent upgrades to new models</li>
+<li>Short product life</li>
+<li>Costly or difficult repairs</li>
+</ul>
+
+</section>
+
+<!-- HOW IT WORKS PAGE -->
+
+<section id="how">
+
+<h2>How Recycling Works</h2>
+
+<ol>
+<li><b>Collection:</b> old devices are gathered.</li>
+<li><b>Sorting and dismantling:</b> batteries and parts are separated.</li>
+<li><b>Shredding:</b> the rest is broken into small pieces.</li>
+<li><b>Recovery:</b> metals, plastic and glass are separated for reuse.</li>
+</ol>
+
+<h2>How You Can Help</h2>
+
+<div class="grid">
+
+<div class="card">
+<span>📉</span>
+<h3>Reduce</h3>
+<p>Buy only what you need.</p>
+</div>
+
+<div class="card">
+<span>🔧</span>
+<h3>Reuse</h3>
+<p>Repair, donate or sell working devices.</p>
+</div>
+
+<div class="card">
+<span>♻️</span>
+<h3>Recycle</h3>
+<p>Give dead devices to an authorised recycler.</p>
+</div>
+
+</div>
+
+<h2>Before giving away a device</h2>
+
+<ol>
+<li>Back up your data.</li>
+<li>Sign out and factory reset.</li>
+<li>Remove SIM and memory cards.</li>
+<li>Give it to an authorised recycler.</li>
+</ol>
+
+<h2>Law in India</h2>
+
+<p>The E-Waste (Management) Rules, 2022 make producers responsible for getting e-waste recycled.</p>
+
+</section>
+
+<!-- EFFECTS PAGE -->
+
+<section id="effects">
+
+<h2>Harmful Effects</h2>
+
+<div class="grid">
+
+<div class="card">
+<span>🧠</span>
+<h3>Lead</h3>
+<p>Damages the brain and nervous system.</p>
+</div>
+
+<div class="card">
+<span>🫁</span>
+<h3>Cadmium</h3>
+<p>Harms the kidneys and bones.</p>
+</div>
+
+<div class="card">
+<span>☠️</span>
+<h3>Mercury</h3>
+<p>Affects the brain and kidneys.</p>
+</div>
+
+<div class="card">
+<span>🔥</span>
+<h3>Open burning</h3>
+<p>Releases toxic smoke into the air.</p>
+</div>
+
+<div class="card">
+<span>💧</span>
+<h3>Dumping</h3>
+<p>Chemicals leak into soil and water.</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- REAL EXAMPLES PAGE -->
+
+<section id="examples">
+
+<h2>Real Examples</h2>
+
+<ul>
+<li><b>Japan:</b> Tokyo 2020 Olympic medals were made from metal recovered from old devices.</li>
+<li><b>India:</b> The E-Waste (Management) Rules, 2022 make producers responsible for recycling.</li>
+</ul>
+
+</section>
+
+<!-- COMPARISON PAGE -->
+
+<section id="comparison">
+
+<h2>Comparison</h2>
+
+<table>
+
+<tr>
+<th>Point</th>
+<th>Proper recycling</th>
+<th>Dumping or burning</th>
+</tr>
+
+<tr>
+<td>Environment</td>
+<td>Less pollution</td>
+<td>Toxic soil, water and air</td>
+</tr>
+
+<tr>
+<td>Health</td>
+<td>Safer for workers</td>
+<td>Exposure to lead and mercury</td>
+</tr>
+
+<tr>
+<td>Resources</td>
+<td>Metals are recovered</td>
+<td>Metals are lost</td>
+</tr>
+
+</table>
+
+</section>
+
+<!-- BENEFITS PAGE -->
+
+<section id="benefits">
+
+<h2>Benefits of Recycling</h2>
+
+<ul>
+<li>Saves metals like gold and copper</li>
+<li>Reduces pollution</li>
+<li>Saves energy</li>
+<li>Creates jobs</li>
+</ul>
+
+</section>
+
+<!-- CALCULATOR PAGE -->
+
+<section id="calculator">
+
+<h2>E-Waste Calculator</h2>
+
+<p>Change any name, weight or quantity. Weights are rough estimates.</p>
+
+<table>
+
+<thead>
+<tr>
+<th>Device</th>
+<th>Weight of one (kg)</th>
+<th>Quantity</th>
+<th>Remove</th>
+</tr>
+</thead>
+
+<tbody id="rows"></tbody>
+
+</table>
+
+<p>
+<button class="btn" type="button" onclick="addRow('New device', 1, 1)">
+Add device
+</button>
+</p>
+
+<h3 id="total"></h3>
+
+<label>
+Full mark of the scale (kg)
+<input type="number" id="max" value="100" min="1" oninput="update()">
+</label>
+
+<div class="scale">
+<div id="bar"></div>
+</div>
+
+</section>
+
+<!-- CONTACT PAGE -->
+
+<section id="contact">
+
+<h2>Contact Us</h2>
+
+<form onsubmit="event.preventDefault(); document.getElementById('msg').textContent='Thank you! (Demo form: nothing is actually sent.)'; this.reset();">
+
+<label>
+Name
+<input type="text" required>
+</label>
+
+<label>
+Email
+<input type="email" required>
+</label>
+
+<label>
+Message
+<textarea rows="4" required></textarea>
+</label>
+
+<button class="btn" type="submit">Send message</button>
+
+</form>
+
+<p id="msg"></p>
+
+</section>
+
+<footer>
+Micro project by Mahek Bhanushali and Akanksha Patil
+</footer>
+
+<script>
+
+// ----- CALCULATOR -----
+
+const rows = document.getElementById("rows");
+
+function addRow(name, weight, qty) {
+
+  const tr = document.createElement("tr");
+
+  tr.innerHTML =
+    '<td><input type="text" value="' + name + '"></td>' +
+    '<td><input type="number" min="0" step="0.1" value="' + weight + '"></td>' +
+    '<td><input type="number" min="0" value="' + qty + '"></td>' +
+    '<td><button type="button" class="btn">✖</button></td>';
+
+  tr.querySelector("button").onclick = function() {
+    tr.remove();
+    update();
+  };
+
+  tr.oninput = update;
+
+  rows.appendChild(tr);
+
+  update();
+}
+
+function update() {
+
+  let total = 0;
+
+  for (const tr of rows.children) {
+
+    const box = tr.querySelectorAll("input");
+
+    total += Number(box[1].value) * Number(box[2].value);
+  }
+
+  const max = Math.max(
+    Number(document.getElementById("max").value) || 1,
+    1
+  );
+
+  document.getElementById("total").textContent =
+    "Total e-waste: " + total.toFixed(2) + " kg";
+
+  document.getElementById("bar").style.width =
+    Math.min(total / max * 100, 100) + "%";
+}
+
+addRow("Mobile phone", 0.2, 1);
+addRow("Laptop", 2, 1);
+addRow("Television", 12, 0);
+addRow("Refrigerator", 50, 0);
+
+
+// ----- YOUTUBE VISUAL UNDERSTANDING LINKS -----
+// Original YouTube search links are preserved.
+// No video player is used.
+// No extra photos are added to other pages.
+
+const topics = {
+
+  home: "what is e-waste electronic waste collection and recycling",
+
+  how: "how e-waste recycling works collection sorting dismantling and material recovery",
+
+  effects: "harmful effects of e-waste on human health and environment",
+
+  examples: "real life examples of e-waste recycling Tokyo 2020 Olympic medals"
+
+};
+
+for (const id in topics) {
+
+  const visualBox =
+
+    '<div class="visual-box">' +
+
+    '<h3>🎥 For Visual Understanding</h3>' +
+
+    '<p>Click below to explore real-life visuals and understand this topic better.</p>' +
+
+    '<a class="btn" target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query=' +
+
+    encodeURIComponent(topics[id]) +
+
+    '">▶ Watch Related Videos on YouTube</a>' +
+
+    '</div>';
+
+  document.getElementById(id).insertAdjacentHTML(
+    "beforeend",
+    visualBox
+  );
+
+}
+
+
+// ----- SEPARATE PAGE NAVIGATION -----
+// Only one section is visible at a time.
+// Clicking a menu button switches the page.
+// No long-page scrolling.
+
+function showPage(page) {
+
+  const sections = document.querySelectorAll("section");
+
+  const links = document.querySelectorAll("nav a");
+
+  let found = false;
+
+  sections.forEach(function(section) {
+
+    const isActive = section.id === page;
+
+    section.style.display = isActive ? "block" : "none";
+
+    if (isActive) {
+      found = true;
+    }
+
+  });
+
+  if (!found) {
+
+    page = "home";
+
+    document.getElementById("home").style.display = "block";
+
+  }
+
+  links.forEach(function(link) {
+
+    link.classList.toggle(
+      "active",
+      link.getAttribute("href") === "#" + page
+    );
+
+  });
+
+  window.scrollTo(0, 0);
+
+}
+
+
+// ----- MENU BUTTON CLICK -----
+
+document.querySelectorAll("nav a").forEach(function(link) {
+
+  link.addEventListener("click", function(event) {
+
+    event.preventDefault();
+
+    const page = this.getAttribute("href").substring(1);
+
+    history.pushState(null, "", "#" + page);
+
+    showPage(page);
+
+  });
+
+});
+
+
+// ----- BACK AND FORWARD BUTTONS -----
+
+window.addEventListener("popstate", function() {
+
+  showPage(window.location.hash.substring(1) || "home");
+
+});
+
+
+// ----- OPEN CORRECT PAGE ON STARTUP -----
+
+showPage(window.location.hash.substring(1) || "home");
+
+</script>
+
+</body>
+</html>
+
